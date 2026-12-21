@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.0.4](https://github.com/rokoucha/akizuki-dg-route-b-exporter/compare/v1.0.3...v1.0.4) - 2026-12-21
+
+- Update Songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/rokoucha/akizuki-dg-route-b-exporter/pull/18
+
 ## [v1.0.3](https://github.com/rokoucha/akizuki-dg-route-b-exporter/compare/v1.0.2...v1.0.3) - 2026-11-26
 
 - 公開ビルドのCI起動条件を修正し既存タグの再公開に対応 by @rokoucha in https://github.com/rokoucha/akizuki-dg-route-b-exporter/pull/12
